@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useRef, useEffect } from 'react';
+import React, { useRef, useEffect, useState } from 'react';
 import * as THREE from 'three';
 import { cn } from '@/lib/utils';
 
@@ -8,10 +8,25 @@ interface SceneProps extends React.HTMLAttributes<HTMLDivElement> {
   shape?: 'sphere' | 'torus' | 'torusKnot' | 'icosahedron';
 }
 
+function isWebGLAvailable() {
+  try {
+    const canvas = document.createElement('canvas');
+    return !!(window.WebGLRenderingContext && (canvas.getContext('webgl') || canvas.getContext('experimental-webgl')));
+  } catch (e) {
+    return false;
+  }
+}
+
 export function Scene({ className, shape = 'sphere', ...props }: SceneProps) {
   const mountRef = useRef<HTMLDivElement>(null);
+  const [hasWebGL, setHasWebGL] = useState(true);
 
   useEffect(() => {
+    if (!isWebGLAvailable()) {
+      setHasWebGL(false);
+      return;
+    }
+
     if (!mountRef.current) return;
 
     const currentMount = mountRef.current;
@@ -117,7 +132,7 @@ export function Scene({ className, shape = 'sphere', ...props }: SceneProps) {
     // Cleanup
     return () => {
       window.removeEventListener('resize', handleResize);
-      if (currentMount) {
+      if (currentMount && renderer.domElement.parentElement === currentMount) {
         currentMount.removeChild(renderer.domElement);
       }
       geometry.dispose();
@@ -126,6 +141,10 @@ export function Scene({ className, shape = 'sphere', ...props }: SceneProps) {
       (plane.material as THREE.Material).dispose();
     };
   }, [shape]);
+  
+  if (!hasWebGL) {
+    return null; // Fallback to rendering nothing if WebGL is not supported
+  }
 
   return <div ref={mountRef} className={cn("w-full h-full", className)} {...props} />;
 }
