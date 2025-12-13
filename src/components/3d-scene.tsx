@@ -66,7 +66,7 @@ export function Scene({ className, shape = 'sphere', ...props }: SceneProps) {
 
     // Material - Enhanced for more realism
     const material = new THREE.MeshStandardMaterial({
-      color: 0x00ffff, // --primary color
+      color: 0x8A2BE2, // --primary color
       metalness: 1.0, // More metallic
       roughness: 0.2, // A bit less rough for sharper reflections
       wireframe: false,
@@ -92,7 +92,7 @@ export function Scene({ className, shape = 'sphere', ...props }: SceneProps) {
     const ambientLight = new THREE.AmbientLight(0xffffff, 0.2); // Slightly brighter ambient
     scene.add(ambientLight);
 
-    const pointLight = new THREE.PointLight(0xccff00, 10, 30); // --accent color, more intense
+    const pointLight = new THREE.PointLight(0xf91880, 10, 30); // --accent color, more intense
     pointLight.position.set(5, 5, 5);
     pointLight.castShadow = true;
     pointLight.shadow.mapSize.width = 2048; // Higher resolution shadow map
@@ -100,7 +100,7 @@ export function Scene({ className, shape = 'sphere', ...props }: SceneProps) {
     pointLight.shadow.bias = -0.0001; // Mitigate shadow artifacts
     scene.add(pointLight);
 
-    const pointLight2 = new THREE.PointLight(0x00ffff, 8, 30); // --primary color
+    const pointLight2 = new THREE.PointLight(0x8A2BE2, 8, 30); // --primary color
     pointLight2.position.set(-5, -5, -5);
     pointLight2.castShadow = false;
     scene.add(pointLight2);
