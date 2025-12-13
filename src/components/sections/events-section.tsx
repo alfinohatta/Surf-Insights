@@ -34,13 +34,13 @@ export function EventsSection() {
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
         {events.map((event) => (
-          <Card key={event.title} className="flex flex-col hover:border-primary transition-all duration-300">
+          <Card key={event.title} className="flex flex-col hover:border-primary/50 transition-all duration-300">
             <CardHeader className="flex-1">
-              <div className="flex justify-between items-center">
+              <div className="flex justify-between items-center mb-2">
                 <p className="text-sm font-semibold text-primary">{event.date}</p>
-                <p className="text-xs font-medium text-muted-foreground bg-secondary px-2 py-1 rounded-full">{event.location}</p>
+                <p className="text-xs font-medium text-muted-foreground bg-muted px-2 py-1 rounded-full">{event.location}</p>
               </div>
-              <CardTitle className="mt-2 text-xl">{event.title}</CardTitle>
+              <CardTitle className="text-xl">{event.title}</CardTitle>
               <CardDescription className="mt-2 text-base">{event.description}</CardDescription>
             </CardHeader>
             <CardFooter>

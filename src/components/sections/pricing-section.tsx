@@ -66,24 +66,24 @@ export function PricingSection() {
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 items-stretch">
         {pricingTiers.map((tier) => (
-          <Card key={tier.name} className={`flex flex-col ${tier.popular ? 'border-primary shadow-primary/20 shadow-lg scale-105' : 'hover:shadow-lg hover:scale-105 transition-all duration-300'}`}>
+          <Card key={tier.name} className={`flex flex-col ${tier.popular ? 'border-primary shadow-primary/20 shadow-lg' : 'hover:shadow-lg transition-shadow duration-300'}`}>
             {tier.popular && (
               <div className="bg-primary text-primary-foreground text-center py-1.5 text-sm font-semibold rounded-t-lg">Most Popular</div>
             )}
             <CardHeader className="text-center">
-              <CardTitle className="text-2xl font-semibold">{tier.name}</CardTitle>
+              <CardTitle className="text-2xl font-bold">{tier.name}</CardTitle>
               <div className="mt-4">
                 <span className="text-5xl font-extrabold">{tier.price}</span>
-                <span className="text-lg font-medium text-muted-foreground">{tier.priceFrequency}</span>
+                {tier.priceFrequency && <span className="text-lg font-medium text-muted-foreground">{tier.priceFrequency}</span>}
               </div>
               <CardDescription className="mt-4 h-12">{tier.description}</CardDescription>
             </CardHeader>
             <CardContent className="flex-1">
               <ul className="space-y-4">
-                {tier.features.map((feature) => (
-                  <li key={feature} className="flex items-start">
-                    <Check className="h-5 w-5 text-green-500 mr-2 shrink-0 mt-1" />
-                    <span>{feature}</span>
+                {tier.features.map((feature, index) => (
+                  <li key={index} className="flex items-start">
+                    <Check className={`h-5 w-5 mr-3 shrink-0 mt-1 ${feature.startsWith('Everything') ? 'text-transparent' : 'text-green-500'}`} />
+                    <span className={feature.startsWith('Everything') ? 'text-sm text-muted-foreground' : ''}>{feature}</span>
                   </li>
                 ))}
               </ul>

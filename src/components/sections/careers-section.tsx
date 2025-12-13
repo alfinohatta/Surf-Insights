@@ -44,21 +44,21 @@ export function CareersSection() {
         </div>
       </div>
       <div className="mt-12 max-w-4xl mx-auto">
-        <ul className="space-y-4">
+        <div className="space-y-4">
           {careers.map((career) => (
-             <li key={career.title} className="p-4 border rounded-lg hover:bg-secondary transition-colors">
+             <div key={career.title} className="p-6 border rounded-lg hover:bg-secondary/50 transition-colors group">
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between">
                 <div className="flex-1 mb-4 sm:mb-0">
-                  <p className="font-semibold text-lg">{career.title}</p>
+                  <p className="font-semibold text-lg text-foreground">{career.title}</p>
                   <p className="text-sm text-muted-foreground mt-1">{career.location} &bull; {career.department}</p>
                 </div>
-                <Button variant="outline">View & Apply</Button>
+                <Button variant="outline" className="group-hover:border-primary group-hover:text-primary transition-colors">View & Apply</Button>
               </div>
-              <p className="mt-3 text-muted-foreground text-sm">{career.description}</p>
-            </li>
+              <p className="mt-4 text-muted-foreground">{career.description}</p>
+            </div>
           ))}
-        </ul>
-        <div className="text-center mt-8">
+        </div>
+        <div className="text-center mt-12">
             <p className="text-muted-foreground">We are always seeking exceptional talent. Don't see a role that fits your unique skillset? <a href="#contact" className="text-primary hover:underline font-medium">Send us your resume</a> and tell us how you can make a transformative impact.</p>
         </div>
       </div>

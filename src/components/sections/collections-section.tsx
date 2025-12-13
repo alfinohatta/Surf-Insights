@@ -1,6 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Section } from './section';
-import { Scene } from '../3d-scene';
 
 const collections = [
     {
@@ -48,7 +47,7 @@ export function CollectionsSection() {
         {collections.map((item) => (
           <Card key={item.id} className="overflow-hidden group hover:shadow-lg transition-shadow duration-300">
             <CardHeader>
-              <CardTitle>{item.title}</CardTitle>
+              <CardTitle className="text-xl">{item.title}</CardTitle>
             </CardHeader>
             <CardContent>
                <p className="text-muted-foreground">{item.description}</p>

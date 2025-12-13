@@ -44,7 +44,7 @@ export function FAQSection() {
           <Accordion type="single" collapsible className="w-full">
             {faqs.map((faq, index) => (
               <AccordionItem key={index} value={`item-${index}`}>
-                <AccordionTrigger className="text-left font-semibold text-lg hover:text-primary transition-colors">{faq.question}</AccordionTrigger>
+                <AccordionTrigger className="text-left font-semibold text-lg hover:text-primary transition-colors py-6">{faq.question}</AccordionTrigger>
                 <AccordionContent className="text-muted-foreground text-base leading-relaxed">{faq.answer}</AccordionContent>
               </AccordionItem>
             ))}

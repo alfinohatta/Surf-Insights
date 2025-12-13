@@ -52,7 +52,7 @@ export function ContactSection() {
         </div>
 
         <Card>
-          <CardContent className="p-6">
+          <CardContent className="p-8">
             <Form {...form}>
               <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                 <FormField
@@ -95,7 +95,7 @@ export function ContactSection() {
                       <FormLabel>Your Inquiry</FormLabel>
                       <FormControl>
                         <div className="relative">
-                           <MessageSquare className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
+                           <MessageSquare className="absolute left-3 top-3.5 h-4 w-4 text-muted-foreground" />
                           <Textarea placeholder="Please describe your challenges, goals, or specific questions..." {...field} rows={5} className="pl-10"/>
                         </div>
                       </FormControl>

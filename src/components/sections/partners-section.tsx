@@ -28,8 +28,10 @@ export function PartnersSection() {
         </div>
       </div>
 
-      <div className="relative mt-12 flex h-48 flex-col justify-center gap-y-6 overflow-hidden">
-        <div className="absolute inset-0 z-10 bg-gradient-to-r from-secondary/50 via-secondary/0 to-secondary/50" />
+      <div className="relative mt-16 flex h-48 flex-col justify-center gap-y-8 overflow-hidden">
+        <div className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-secondary/50 to-transparent z-10" />
+        <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-secondary/50 to-transparent z-10" />
+
 
         {/* Lane 1 */}
         <div className="flex animate-[scroll-x_40s_linear_infinite] items-center gap-x-12 will-change-transform">

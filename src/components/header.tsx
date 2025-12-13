@@ -44,7 +44,7 @@ export function Header() {
                 <span className="sr-only">Open menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="left">
+            <SheetContent side="left" className="p-0">
               <div className="flex h-full flex-col">
                 <div className="flex items-center justify-between p-4 border-b">
                    <Link href="#home" onClick={() => setMenuOpen(false)}>
@@ -55,13 +55,13 @@ export function Header() {
                     <span className="sr-only">Close menu</span>
                   </Button>
                 </div>
-                <nav className="flex-1 flex flex-col gap-y-4 p-4">
+                <nav className="flex-1 flex flex-col gap-y-2 p-4">
                   {NAV_LINKS.map((link) => (
                     <Link
                       key={link.href}
                       href={link.href}
                       onClick={() => setMenuOpen(false)}
-                      className="text-lg font-medium transition-colors hover:text-primary"
+                      className="px-3 py-2 text-lg font-medium transition-colors hover:text-primary rounded-md hover:bg-muted"
                     >
                       {link.label}
                     </Link>
