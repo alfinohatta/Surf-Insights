@@ -1,3 +1,4 @@
+import { Scene } from '../3d-scene';
 import { Section } from './section';
 
 export function AboutSection() {
@@ -13,16 +14,8 @@ export function AboutSection() {
             <p>We are meticulously engineering a system to empower every crypto participant—from the ambitious solo trader to the sophisticated institutional fund—with the clarity and foresight required to master the market’s inherent volatility. Our purpose is to filter signal from noise, allowing you to execute high-conviction strategies with unwavering confidence.</p>
           </div>
         </div>
-        <div className="flex items-center justify-center">
-            <div className="w-full max-w-md space-y-4 rounded-lg border bg-secondary/50 p-6 shadow-md">
-                <h3 className="text-xl font-semibold text-center">Our Core Philosophy</h3>
-                <ul className="list-disc list-inside space-y-3 text-left text-muted-foreground">
-                    <li><span className="font-semibold text-foreground">Intelligence over Information:</span> We go beyond surface-level data, relentlessly pursuing the 'why' to deliver deep, strategic intelligence that drives decisions.</li>
-                    <li><span className="font-semibold text-foreground">Effortless Power:</span> We believe the most powerful tools should feel intuitive. We shoulder the burden of complexity, delivering a seamless and accessible user experience.</li>
-                    <li><span className="font-semibold text-foreground">Unyielding Integrity:</span> In a market where trust is paramount, our commitment to transparent, unbiased, and verifiable data is absolute. Every insight is traceable to its source.</li>
-                    <li><span className="font-semibold text-foreground">Relentless Adaptation:</span> The crypto market is in a state of perpetual motion, and so are we. Our platform is built for continuous evolution, ensuring you always stay ahead of market dynamics.</li>
-                </ul>
-            </div>
+        <div className="flex items-center justify-center h-80 lg:h-96">
+            <Scene shape="icosahedron" />
         </div>
       </div>
     </Section>

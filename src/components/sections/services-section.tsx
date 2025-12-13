@@ -1,25 +1,25 @@
-import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import { BarChart, Search, Bot, Feather } from 'lucide-react';
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { Section } from './section';
+import { Scene } from '../3d-scene';
 
 const services = [
   {
-    icon: <BarChart className="h-8 w-8 text-primary" />,
+    shape: 'sphere' as const,
     title: 'Low-Latency Analytics Engine',
     description: 'Instantly process and visualize terabytes of blockchain data from multiple L1s and L2s. With block-by-block data ingestion, you will never miss a market-moving on-chain event.',
   },
   {
-    icon: <Search className="h-8 w-8 text-primary" />,
+    shape: 'torus' as const,
     title: 'Cross-Domain AI Research',
     description: 'Our AI agent autonomously conducts deep research across on-chain data, social feeds, and millions of web sources to uncover emerging narratives and thematic investment trends before they are widely recognized.',
   },
   {
-    icon: <Bot className="h-8 w-8 text-primary" />,
+    shape: 'icosahedron' as const,
     title: 'AI-Synthesized Alpha',
     description: 'Move beyond raw data entirely. Receive automated alpha reports, smart money alerts, and predictive analytics that highlight critical signals and filter out distracting market noise, delivered directly to you.',
   },
   {
-    icon: <Feather className="h-8 w-8 text-primary" />,
+    shape: 'torusKnot' as const,
     title: 'Natural Language Interface',
     description: 'Interact with complex, multi-chain crypto data using simple, conversational language. Ask questions like "Show me whale wallets accumulating new AI tokens on Solana" and receive instant, structured answers.',
   },
@@ -36,14 +36,16 @@ export function ServicesSection() {
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
         {services.map((service) => (
-          <Card key={service.title} className="text-center hover:shadow-lg transition-shadow duration-300 hover:-translate-y-1">
+          <Card key={service.title} className="text-center hover:shadow-lg transition-shadow duration-300 hover:-translate-y-1 overflow-hidden">
             <CardHeader>
-              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 mb-4">
-                {service.icon}
+              <div className="mx-auto h-40 w-40 flex items-center justify-center mb-4">
+                <Scene shape={service.shape} />
               </div>
               <CardTitle className="mt-4 text-xl">{service.title}</CardTitle>
-              <CardDescription className="mt-2 text-base">{service.description}</CardDescription>
             </CardHeader>
+            <CardContent>
+              <CardDescription className="text-base">{service.description}</CardDescription>
+            </CardContent>
           </Card>
         ))}
       </div>

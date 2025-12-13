@@ -1,5 +1,6 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Section } from './section';
+import { Scene } from '../3d-scene';
 
 const collections = [
     {

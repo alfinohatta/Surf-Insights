@@ -2,11 +2,15 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import { Section } from './section';
+import { Scene } from '../3d-scene';
 
 export function HeroSection() {
   return (
     <Section id="home" className="relative isolate overflow-hidden bg-background">
-      <div className="mx-auto max-w-4xl text-center">
+      <div className="absolute inset-0 z-0 opacity-20">
+         <Scene shape="torusKnot" />
+      </div>
+      <div className="mx-auto max-w-4xl text-center relative z-10">
         <h1 className="font-headline text-4xl font-extrabold tracking-tight sm:text-6xl lg:text-7xl">
           Transform Market Noise into{' '}
           <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
