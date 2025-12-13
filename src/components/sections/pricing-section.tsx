@@ -9,12 +9,13 @@ const pricingTiers = [
     name: 'Analyst',
     price: '$49',
     priceFrequency: '/month',
-    description: 'For the individual trader and analyst looking to sharpen their edge.',
+    description: 'For the dedicated individual trader and analyst focused on sharpening their market edge.',
     features: [
-        'Unlimited Real-time Dashboards', 
+        'Unlimited Real-Time Dashboards', 
         'Core On-chain Data (L1s)', 
-        'Curated Social Sentiment Feeds', 
-        '24-Hour Email Support',
+        'Curated Social Sentiment Feeds',
+        'Wallet Profiling & Labeling',
+        'Standard Email Support',
         '50 AI Research Queries/Month'
     ],
     cta: 'Start with Analyst',
@@ -24,13 +25,13 @@ const pricingTiers = [
     name: 'Pro',
     price: '$99',
     priceFrequency: '/month',
-    description: 'For the professional trader who needs institutional-grade tools and speed.',
+    description: 'For the professional trader and small fund demanding institutional-grade tools and execution speed.',
     features: [
         'Everything in Analyst, plus:',
-        'Web & News Research Agent', 
-        'AI-Powered Narrative Reports', 
-        'Expanded On-chain Data (L2s)', 
-        'Priority Email & Chat Support',
+        'AI-Powered Web & News Research Agent', 
+        'Automated Narrative Summary Reports', 
+        'Expanded On-chain Data (L1s & L2s)', 
+        'Priority Email & Community Chat Support',
         '250 AI Research Queries/Month'
     ],
     cta: 'Go Pro',
@@ -40,14 +41,14 @@ const pricingTiers = [
     name: 'Builder',
     price: 'Custom',
     priceFrequency: '',
-    description: 'For funds and teams building custom solutions on top of our data.',
+    description: 'For quantitative funds and development teams building bespoke solutions on our infrastructure.',
     features: [
         'Everything in Pro, plus:',
-        'Full REST API Access', 
-        'Dedicated Support Engineer', 
-        'Custom Data Integrations',
-        'On-premise Deployment Options',
-        'Unlimited AI Queries'
+        'Full REST & WebSocket API Access', 
+        'Dedicated Technical Account Manager', 
+        'Custom Data Integrations (Proprietary)',
+        'On-premise or Private Cloud Deployment',
+        'Unlimited AI Queries & Model Training'
     ],
     cta: 'Contact Sales',
     popular: false,
@@ -58,9 +59,9 @@ export function PricingSection() {
   return (
     <Section id="pricing" className="bg-secondary">
       <div className="text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Pricing That Scales With Your Ambition</h2>
+        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Pricing That Aligns With Your Ambition</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <p>Find the perfect plan to match your strategic needs. From solo analysts to large-scale enterprises, Surf Insights provides the tools you need to find your edge and execute with confidence. Start your 14-day free trial today.</p>
+          <p>Select the precise plan to match your strategic requirements. From solo analysts to large-scale quantitative funds, Surf Insights delivers the tools required to find your edge and execute with absolute confidence. Begin your unrestricted 14-day free trial today.</p>
         </div>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 items-stretch">

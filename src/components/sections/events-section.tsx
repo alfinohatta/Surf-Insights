@@ -5,20 +5,20 @@ import { Section } from './section';
 const events = [
   {
     date: 'OCT 22',
-    title: 'Web3 Builders Summit',
-    description: 'A two-day virtual summit focused on the future of dApps. Join talks from industry leaders on modular architecture, zero-knowledge proofs, and creating delightful user experiences in a decentralized world.',
+    title: 'Web3 Builders Summit: The Scalability Frontier',
+    description: 'A two-day virtual summit exploring the future of decentralized applications. Join technical talks from industry leaders on modular blockchain architecture, the latest in zero-knowledge proofs, and strategies for creating frictionless user experiences.',
     location: 'Online',
   },
   {
     date: 'NOV 05',
-    title: 'DeFi Alpha: A Data Masterclass',
-    description: 'This live, hands-on webinar will guide you through using Surf Insights to find verifiable alpha in DeFi. Learn advanced on-chain forensics and narrative-spotting techniques directly from our research team.',
+    title: 'DeFi Alpha Masterclass: On-Chain Forensics',
+    description: 'A live, hands-on webinar where our lead research analysts guide you through using Surf Insights to uncover verifiable alpha. Learn advanced on-chain forensics, wallet profiling, and narrative-spotting techniques.',
     location: 'Webinar',
   },
   {
     date: 'DEC 01',
-    title: 'Crypto Traders London Meetup',
-    description: 'An exclusive, informal meetup for professional traders and quants. Discuss strategies, market structure, and network with your peers over drinks. Sponsored and hosted by Surf Insights.',
+    title: 'Institutional Crypto & Quant London',
+    description: 'An exclusive, invitation-only meetup for professional traders, quants, and fund managers. Join us for an evening of candid discussion on market structure, quantitative strategies, and alpha generation. Hosted by Surf Insights.',
     location: 'London, UK',
   },
 ];
@@ -27,9 +27,9 @@ export function EventsSection() {
   return (
     <Section id="events">
       <div className="text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Connect with the Community</h2>
+        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Connect with the Crypto Vanguard</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <p>We believe learning and growth happen best in community. Join us at our upcoming digital and in-person events to connect with fellow crypto professionals, learn from experts, and get a sneak peek at the future of the Surf Insights platform.</p>
+          <p>We firmly believe that learning and innovation accelerate in community. Join us at our upcoming digital and in-person events to network with fellow crypto professionals, learn from industry pioneers, and get an inside look at the future of the Surf Insights platform.</p>
         </div>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
@@ -44,7 +44,7 @@ export function EventsSection() {
               <CardDescription className="mt-2 text-base">{event.description}</CardDescription>
             </CardHeader>
             <CardFooter>
-              <Button variant="outline" className='w-full'>RSVP and Details</Button>
+              <Button variant="outline" className='w-full'>Request Invite & Details</Button>
             </CardFooter>
           </Card>
         ))}

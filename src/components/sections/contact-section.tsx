@@ -34,8 +34,8 @@ export function ContactSection() {
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
     toast({
-      title: 'Message Sent!',
-      description: "Thanks for reaching out. We'll be in touch shortly.",
+      title: 'Message Received!',
+      description: "Thank you for your interest. A member of our team will be in touch with you shortly.",
     });
     form.reset();
   }
@@ -44,10 +44,10 @@ export function ContactSection() {
     <Section id="contact" className="bg-secondary">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
         <div className="flex flex-col justify-center">
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Start the Conversation</h2>
+          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Connect With Our Team</h2>
           <div className="mt-4 text-lg text-muted-foreground space-y-4">
-            <p>Whether you're looking for a personalized demo, have a question about our API, or want to discuss a custom enterprise solution, our team is here to help. We are passionate about helping our clients succeed and are ready to provide the answers you need.</p>
-            <p>Fill out the form, and a dedicated specialist will get back to you promptly. We're excited to learn about your goals and explore how Surf Insights can help you achieve them.</p>
+            <p>Whether you're seeking a personalized platform demonstration, have a technical question about our API, or wish to explore a bespoke enterprise solution, our dedicated team is ready to assist. We are passionate about empowering our clients and providing the precise answers you need to succeed.</p>
+            <p>Please fill out the form with details about your inquiry. A specialist will review your submission and get back to you promptly. We look forward to learning about your objectives and exploring how Surf Insights can help you achieve them.</p>
           </div>
         </div>
 
@@ -64,7 +64,7 @@ export function ContactSection() {
                       <FormControl>
                         <div className="relative">
                           <User className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-                          <Input placeholder="Your Name" {...field} className="pl-10" />
+                          <Input placeholder="e.g. John Doe" {...field} className="pl-10" />
                         </div>
                       </FormControl>
                       <FormMessage />
@@ -76,11 +76,11 @@ export function ContactSection() {
                   name="email"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Email Address</FormLabel>
+                      <FormLabel>Business Email Address</FormLabel>
                       <FormControl>
                         <div className="relative">
                           <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-                          <Input type="email" placeholder="your.email@example.com" {...field} className="pl-10" />
+                          <Input type="email" placeholder="e.g. j.doe@example.com" {...field} className="pl-10" />
                         </div>
                       </FormControl>
                       <FormMessage />
@@ -92,11 +92,11 @@ export function ContactSection() {
                   name="message"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Your Message</FormLabel>
+                      <FormLabel>Your Inquiry</FormLabel>
                       <FormControl>
                         <div className="relative">
                            <MessageSquare className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
-                          <Textarea placeholder="Tell us about your challenges and what you hope to achieve..." {...field} rows={5} className="pl-10"/>
+                          <Textarea placeholder="Please describe your challenges, goals, or specific questions..." {...field} rows={5} className="pl-10"/>
                         </div>
                       </FormControl>
                       <FormMessage />
@@ -104,7 +104,7 @@ export function ContactSection() {
                   )}
                 />
                 <Button type="submit" className="w-full" disabled={form.formState.isSubmitting}>
-                  {form.formState.isSubmitting ? 'Submitting...' : 'Send Message'}
+                  {form.formState.isSubmitting ? 'Submitting...' : 'Submit Inquiry'}
                 </Button>
               </form>
             </Form>

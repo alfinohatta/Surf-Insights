@@ -19,9 +19,9 @@ export function PartnersSection() {
   return (
     <Section id="partners" className="bg-secondary">
       <div className="text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Trusted by the Ecosystem's Best</h2>
+        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Powering the Ecosystem's Sharpest Funds & Protocols</h2>
         <div className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
-          <p>We believe progress is a collective effort. We forge deep partnerships with leading venture funds, protocols, and data providers to enrich our platform, contribute to open data standards, and foster a more transparent, efficient market for all participants.</p>
+          <p>We believe sustainable progress is a collective endeavor. We forge deep, symbiotic partnerships with leading venture funds, protocols, and data providers to enrich our platform, contribute to open data standards, and foster a more transparent, efficient market for every participant.</p>
         </div>
       </div>
       <div className="mt-12">

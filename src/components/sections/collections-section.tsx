@@ -4,33 +4,33 @@ import { Section } from './section';
 const collections = [
     {
       "id": "collection-1",
-      "title": "Network Health & Fees",
-      "description": "Real-time visualization of Bitcoin and Ethereum network congestion, transaction fees (Gwei), and mempool status to optimize your transaction timing."
+      "title": "Network Health & Fee Forecaster",
+      "description": "Visualize real-time Bitcoin and Ethereum network congestion, transaction fees (Gwei), and mempool status. Our models provide short-term fee predictions to optimize your transaction timing and cost."
     },
     {
       "id": "collection-2",
-      "title": "Smart Money Flow",
-      "description": "Track whale wallet movements, seed investor activity, and exchange inflows/outflows across top-tier CEXs and DEXs to follow the capital."
+      "title": "Smart Money Flow & Profiler",
+      "description": "Go beyond simple wallet tracking. We identify and profile whale wallets, seed investor clusters, and fund-level entities, tracking their movements and portfolio changes across CEXs and DEXs to reveal where conviction capital is moving."
     },
     {
       "id": "collection-3",
-      "title": "Social Dominance & Sentiment",
-      "description": "Aggregate and score social media sentiment, volume, and engagement from crypto-native X (Twitter) and Farcaster for the top 250 assets."
+      "title": "Narrative Volatility Index",
+      "description": "Our AI aggregates and scores social media sentiment, volume, and engagement from crypto-native X (Twitter) and Farcaster. We identify emerging narratives and quantify their market impact potential for the top 500 assets."
     },
     {
       "id": "collection-4",
-      "title": "Perpetual Futures & Funding",
-      "description": "A comprehensive dataset of historical and real-time funding rates, open interest, and liquidations for perpetual futures across all major derivatives exchanges."
+      "title": "Derivatives & Liquidations Heatmap",
+      "description": "Access a complete dataset of historical and real-time funding rates, open interest, and liquidation levels for perpetual futures across all major derivatives exchanges. Identify over-leveraged positions and potential volatility hotspots."
     },
     {
       "id": "collection-5",
-      "title": "Stablecoin Dynamics",
-      "description": "Analyze the minting, burning, distribution, and velocity of major stablecoins (USDT, USDC, DAI) to gauge market liquidity and risk appetite."
+      "title": "Stablecoin Economic Monitor",
+      "description": "Analyze the full lifecycle of major stablecoins (USDT, USDC, DAI, etc.). Track mint/burn mechanics, on-chain velocity, exchange reserves, and de-pegging risk indicators to gauge overall market liquidity and systemic risk."
     },
     {
       "id": "collection-6",
-      "title": "Liquid Staking & Yields",
-      "description": "Monitor and compare staking yields, validator performance, and LSD (Liquid Staking Derivatives) adoption across leading Proof-of-Stake networks."
+      "title": "LST & Restaking Yield Intelligence",
+      "description": "Monitor and compare staking yields, validator performance, and Liquid Staking Token (LST) de-peg risk across all leading PoS networks. Our models analyze the complex dynamics of restaking protocols like EigenLayer to identify sustainable yield opportunities."
     }
   ]
 
@@ -38,9 +38,9 @@ export function CollectionsSection() {
   return (
     <Section id="collections">
       <div className="text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Actionable, Curated Data Collections</h2>
+        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Institutional-Grade, Curated Data Collections</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            <p>Dive into our institutional-grade data collections. We've done the heavy lifting of data engineering so you can focus on analysis. Each dataset is cleaned, structured, and primed to fuel your research, models, and trading strategies from day one.</p>
+            <p>Stop wasting time on data janitorial work. We perform the heavy lifting of data engineering, delivering cleaned, structured, and enriched datasets. Each collection is primed to fuel your proprietary research, quantitative models, and high-frequency trading strategies from day one.</p>
         </div>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">

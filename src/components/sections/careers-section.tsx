@@ -6,31 +6,31 @@ const careers = [
     title: 'Senior Frontend Engineer (React & Next.js)',
     location: 'Remote (Global)',
     department: 'Engineering',
-    description: 'Build and refine the user-facing experience of our analytics platform, creating intuitive, high-performance interfaces for complex data visualization.'
+    description: 'Spearhead the development of our user-facing analytics platform. You will be responsible for creating highly performant, intuitive, and visually stunning interfaces for complex data visualization, setting the standard for user experience in the crypto data space.'
   },
   {
     title: 'AI/ML Research Scientist (NLP & Time Series)',
     location: 'Remote (Global)',
     department: 'Research & Development',
-    description: 'Pioneer new models for market narrative detection, sentiment analysis, and predictive on-chain analytics to power the core of our insights engine.'
+    description: 'Join our core R&D team to pioneer novel machine learning models. Your work will focus on market narrative detection, advanced sentiment analysis, and predictive on-chain analytics that form the intelligent heart of our insights engine.'
   },
   {
-    title: 'Product Manager, DeFi Integrations',
+    title: 'Senior Product Manager, DeFi Integrations',
     location: 'New York, NY or Remote (US)',
     department: 'Product',
-    description: 'Own the roadmap for integrating new L1/L2 ecosystems and DeFi protocols, ensuring our platform provides the most comprehensive data in the industry.'
+    description: 'Take full ownership of the product roadmap for integrating new L1/L2 ecosystems, DeFi protocols, and emerging data sources. Your strategic vision will ensure our platform offers the most comprehensive and cutting-edge data in the industry.'
   },
   {
     title: 'Quantitative Analyst (Crypto Markets)',
     location: 'London, UK or Remote (EU)',
     department: 'Analytics',
-    description: 'Bridge the gap between data and alpha by designing and backtesting novel trading strategies and analytical models using our proprietary datasets.'
+    description: 'Act as the crucial bridge between raw data and verifiable alpha. You will design, backtest, and deploy novel trading strategies and analytical models using our proprietary datasets, directly influencing the next wave of quantitative tools.'
   },
   {
-    title: 'Head of Community & Growth',
+    title: 'Head of Community & Strategic Growth',
     location: 'Remote (Global)',
     department: 'Marketing',
-    description: 'Lead the charge in building a vibrant, engaged community of power-users, and drive strategic initiatives to expand our reach across the crypto ecosystem.'
+    description: 'Become the voice of Surf Insights. You will lead the charge in cultivating a vibrant, highly engaged community of power-users and drive strategic initiatives to expand our global footprint across the entire crypto ecosystem.'
   },
 ];
 
@@ -38,9 +38,9 @@ export function CareersSection() {
   return (
     <Section id="careers">
       <div className="text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Join Us in Building the Future of Crypto Intelligence</h2>
+        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Build the Future of Financial Intelligence</h2>
         <div className="mt-4 max-w-3xl mx-auto text-lg text-muted-foreground">
-          <p>We are a results-oriented, fully-distributed team of builders, researchers, and financial experts united by a single passion: making crypto markets more transparent and efficient. We tackle deeply complex challenges at the nexus of AI, big data, and finance. If you are driven to create category-defining products and thrive in an environment of intellectual curiosity, let's connect.</p>
+          <p>We are a lean, fully-distributed team of builders, researchers, and financial experts united by a singular obsession: making crypto markets more transparent, efficient, and accessible. We thrive on solving deeply complex challenges at the nexus of artificial intelligence, big data, and decentralized finance. If you are relentlessly driven to create category-defining products and flourish in an environment of intense intellectual curiosity, we want to hear from you.</p>
         </div>
       </div>
       <div className="mt-12 max-w-4xl mx-auto">
@@ -59,7 +59,7 @@ export function CareersSection() {
           ))}
         </ul>
         <div className="text-center mt-8">
-            <p className="text-muted-foreground">Our team is always growing. Don't see a role that fits? <a href="#" className="text-primary hover:underline font-medium">Send us your resume</a> and tell us how you can make an impact.</p>
+            <p className="text-muted-foreground">We are always seeking exceptional talent. Don't see a role that fits your unique skillset? <a href="#contact" className="text-primary hover:underline font-medium">Send us your resume</a> and tell us how you can make a transformative impact.</p>
         </div>
       </div>
     </Section>
