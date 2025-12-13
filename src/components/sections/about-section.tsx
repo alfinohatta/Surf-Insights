@@ -1,5 +1,3 @@
-import { DynamicContent } from '@/components/dynamic-content';
-import { ThreeScene } from '@/components/three-scene';
 import { Section } from './section';
 
 export function AboutSection() {
@@ -11,11 +9,10 @@ export function AboutSection() {
             About Surf Insights
           </h2>
           <div className="text-lg text-muted-foreground space-y-4">
-            <DynamicContent sectionName="About" />
+            <p>Surf Insights is an AI-powered crypto command hub that transforms fragmented data from on-chain sources, social media, and web research into actionable insights for traders, analysts, and builders.</p>
           </div>
         </div>
         <div className="flex items-center justify-center">
-          <ThreeScene className="max-w-md" />
         </div>
       </div>
     </Section>

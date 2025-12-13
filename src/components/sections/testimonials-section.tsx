@@ -1,7 +1,6 @@
 import { Card, CardContent } from '@/components/ui/card';
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
-import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { DynamicContent } from '../dynamic-content';
+import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Section } from './section';
 
 const testimonials = [
@@ -37,7 +36,7 @@ export function TestimonialsSection() {
       <div className="text-center">
         <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">What Our Users Say</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <DynamicContent sectionName="Testimonials" />
+          <p>Hear from our users about how Surf Insights has transformed their crypto analysis and trading workflows. Their success stories are a testament to the power of our platform.</p>
         </div>
       </div>
       <Carousel
@@ -56,7 +55,6 @@ export function TestimonialsSection() {
                     <blockquote className="text-lg italic">"{testimonial.quote}"</blockquote>
                     <div className="mt-6 flex items-center gap-4">
                       <Avatar>
-                        <AvatarImage src={`https://picsum.photos/seed/avatar${index}/40/40`} data-ai-hint="person" />
                         <AvatarFallback>{testimonial.avatar}</AvatarFallback>
                       </Avatar>
                       <div>

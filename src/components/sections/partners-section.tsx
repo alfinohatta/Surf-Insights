@@ -1,4 +1,3 @@
-import { DynamicContent } from '../dynamic-content';
 import { Section } from './section';
 
 const partners = [
@@ -16,7 +15,7 @@ export function PartnersSection() {
       <div className="text-center">
         <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Our Partners</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <DynamicContent sectionName="Partners" />
+          <p>We collaborate with leading companies and protocols in the crypto ecosystem to enhance our data offerings and provide more value to our users. Our partners are integral to our mission.</p>
         </div>
       </div>
       <div className="mt-12">

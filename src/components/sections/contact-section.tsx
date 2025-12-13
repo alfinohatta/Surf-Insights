@@ -9,7 +9,6 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form';
 import { useToast } from '@/hooks/use-toast';
-import { DynamicContentClient } from '../dynamic-content-client';
 import { Section } from './section';
 import { Card, CardContent } from '../ui/card';
 
@@ -46,7 +45,7 @@ export function ContactSection() {
         <div>
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Get in Touch</h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <DynamicContentClient sectionName="Contact" />
+            <p>Have a question or want to learn more about Surf Insights? Fill out the form, and our team will get back to you as soon as possible.</p>
           </div>
         </div>
 

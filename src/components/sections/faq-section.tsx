@@ -1,5 +1,4 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { DynamicContent } from '../dynamic-content';
 import { Section } from './section';
 
 const faqs = [
@@ -30,7 +29,7 @@ export function FAQSection() {
             Frequently Asked Questions
           </h2>
           <div className="mt-4 text-lg text-muted-foreground">
-            <DynamicContent sectionName="FAQ" />
+            <p>Find answers to common questions about Surf Insights. If you don’t see your question here, feel free to reach out to our support team.</p>
           </div>
         </div>
         <div className="lg:col-span-2">

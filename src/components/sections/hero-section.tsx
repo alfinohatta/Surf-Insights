@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { DynamicContent } from '@/components/dynamic-content';
 import { ArrowRight } from 'lucide-react';
 import { Section } from './section';
 
@@ -15,7 +14,7 @@ export function HeroSection() {
           </span>
         </h1>
         <div className="mt-6 text-lg leading-8 text-muted-foreground">
-          <DynamicContent sectionName="Hero Subheading" />
+          <p>Surf Insights is an AI-powered crypto command hub that transforms fragmented data from on-chain sources, social media, and web research into actionable insights for traders, analysts, and builders.</p>
         </div>
         <div className="mt-10 flex items-center justify-center gap-x-6">
           <Button asChild size="lg">

@@ -1,6 +1,5 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
-import { DynamicContent } from '../dynamic-content';
 import { Section } from './section';
 
 const events = [
@@ -27,7 +26,7 @@ export function EventsSection() {
       <div className="text-center">
         <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Upcoming Events</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <DynamicContent sectionName="Events" />
+          <p>Join our community at upcoming events, webinars, and meetups. Connect with fellow crypto enthusiasts, learn from experts, and get a firsthand look at the latest features from Surf Insights.</p>
         </div>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">

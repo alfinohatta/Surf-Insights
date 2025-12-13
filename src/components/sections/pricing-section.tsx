@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter } from '@/components/ui/card';
 import { Check } from 'lucide-react';
-import { DynamicContent } from '../dynamic-content';
 import { Section } from './section';
 
 const pricingTiers = [
@@ -41,7 +40,7 @@ export function PricingSection() {
       <div className="text-center">
         <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Pricing Plans</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <DynamicContent sectionName="Pricing" />
+          <p>Choose the plan that fits your needs. Whether you're an individual analyst, a professional trader, or a large team, Surf Insights has a pricing plan to help you succeed.</p>
         </div>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">

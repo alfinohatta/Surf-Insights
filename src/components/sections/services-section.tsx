@@ -1,6 +1,5 @@
 import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { BarChart, Search, Bot, Feather } from 'lucide-react';
-import { DynamicContent } from '../dynamic-content';
 import { Section } from './section';
 
 const services = [
@@ -32,7 +31,7 @@ export function ServicesSection() {
       <div className="text-center">
         <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Our Services</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <DynamicContent sectionName="Services" />
+          <p>Our platform offers a suite of services designed to provide you with a competitive edge. From real-time analytics to automated execution, we provide the tools you need to navigate the crypto markets.</p>
         </div>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">

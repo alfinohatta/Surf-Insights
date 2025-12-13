@@ -1,5 +1,4 @@
 import { Button } from '@/components/ui/button';
-import { DynamicContent } from '../dynamic-content';
 import { Section } from './section';
 
 const careers = [
@@ -23,7 +22,7 @@ export function CareersSection() {
       <div className="text-center">
         <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Join Our Team</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <DynamicContent sectionName="Careers" />
+          <p>We are a passionate team of builders, traders, and analysts dedicated to making crypto data more accessible and actionable. If you are excited about solving complex problems in the Web3 space, we would love to hear from you.</p>
         </div>
       </div>
       <div className="mt-12 max-w-2xl mx-auto">
