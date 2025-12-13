@@ -11,6 +11,7 @@ import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '
 import { useToast } from '@/hooks/use-toast';
 import { Section } from './section';
 import { Card, CardContent } from '../ui/card';
+import { Mail, MessageSquare, User } from 'lucide-react';
 
 const formSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
@@ -42,10 +43,13 @@ export function ContactSection() {
   return (
     <Section id="contact" className="bg-secondary">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-        <div>
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Get in Touch</h2>
-          <div className="mt-4 text-lg text-muted-foreground">
-            <p>Have a question or want to learn more about Surf Insights? Fill out the form, and our team will get back to you as soon as possible.</p>
+        <div className="flex flex-col justify-center">
+          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Let's Connect</h2>
+          <div className="mt-4 text-lg text-muted-foreground space-y-4">
+            <p>Whether you have a question about our features, pricing, need a demo, or anything else, our team is ready to answer all your questions. Fill out the form, and we'll be in touch as soon as possible.</p>
+            <div className='text-base'>
+              <p>We're excited to help you navigate the crypto markets with confidence.</p>
+            </div>
           </div>
         </div>
 
@@ -58,9 +62,12 @@ export function ContactSection() {
                   name="name"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Name</FormLabel>
+                      <FormLabel>Full Name</FormLabel>
                       <FormControl>
-                        <Input placeholder="Your Name" {...field} />
+                        <div className="relative">
+                          <User className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+                          <Input placeholder="Your Name" {...field} className="pl-10" />
+                        </div>
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -71,9 +78,12 @@ export function ContactSection() {
                   name="email"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Email</FormLabel>
+                      <FormLabel>Email Address</FormLabel>
                       <FormControl>
-                        <Input placeholder="your.email@example.com" {...field} />
+                        <div className="relative">
+                          <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+                          <Input type="email" placeholder="your.email@example.com" {...field} className="pl-10" />
+                        </div>
                       </FormControl>
                       <FormMessage />
                     </FormItem>
@@ -84,16 +94,19 @@ export function ContactSection() {
                   name="message"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Message</FormLabel>
+                      <FormLabel>Your Message</FormLabel>
                       <FormControl>
-                        <Textarea placeholder="How can we help you?" {...field} rows={5} />
+                        <div className="relative">
+                           <MessageSquare className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
+                          <Textarea placeholder="How can we help you succeed in the crypto markets?" {...field} rows={5} className="pl-10"/>
+                        </div>
                       </FormControl>
                       <FormMessage />
                     </FormItem>
                   )}
                 />
                 <Button type="submit" className="w-full" disabled={form.formState.isSubmitting}>
-                  {form.formState.isSubmitting ? 'Sending...' : 'Send Message'}
+                  {form.formState.isSubmitting ? 'Submitting...' : 'Send Message'}
                 </Button>
               </form>
             </Form>
