@@ -27,46 +27,65 @@ export function Scene({ className, shape = 'sphere', ...props }: SceneProps) {
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
     renderer.setSize(currentMount.clientWidth, currentMount.clientHeight);
     renderer.setPixelRatio(window.devicePixelRatio);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     currentMount.appendChild(renderer.domElement);
 
     // Geometry
     let geometry: THREE.BufferGeometry;
     switch (shape) {
       case 'torus':
-        geometry = new THREE.TorusGeometry(2, 0.5, 16, 100);
+        geometry = new THREE.TorusGeometry(2, 0.5, 32, 100);
         break;
       case 'torusKnot':
-        geometry = new THREE.TorusKnotGeometry(1.5, 0.4, 100, 16);
+        geometry = new THREE.TorusKnotGeometry(1.5, 0.4, 128, 16);
         break;
       case 'icosahedron':
-        geometry = new THREE.IcosahedronGeometry(2);
+        geometry = new THREE.IcosahedronGeometry(2.2);
         break;
       case 'sphere':
       default:
-        geometry = new THREE.SphereGeometry(2, 32, 32);
+        geometry = new THREE.SphereGeometry(2, 64, 64);
         break;
     }
 
     // Material
     const material = new THREE.MeshStandardMaterial({
       color: 0x00ffff, // --primary color
-      metalness: 0.7,
-      roughness: 0.2,
-      wireframe: true,
+      metalness: 0.9,
+      roughness: 0.1,
+      wireframe: false, // Changed for solid, realistic look
     });
     const mesh = new THREE.Mesh(geometry, material);
+    mesh.castShadow = true;
     scene.add(mesh);
+    
+    // A plane to receive shadows, but it's invisible
+    const plane = new THREE.Mesh(
+        new THREE.PlaneGeometry(100, 100),
+        new THREE.ShadowMaterial({ opacity: 0.2 })
+    );
+    plane.receiveShadow = true;
+    plane.position.z = -2;
+    scene.add(plane);
 
     // Lights
+    const hemisphereLight = new THREE.HemisphereLight(0xffffff, 0x000000, 0.2);
+    scene.add(hemisphereLight);
+
     const ambientLight = new THREE.AmbientLight(0xffffff, 0.1);
     scene.add(ambientLight);
 
-    const pointLight = new THREE.PointLight(0xccff00, 3, 100); // --accent color
-    pointLight.position.set(5, 5, 5);
+    const pointLight = new THREE.PointLight(0xccff00, 5, 20); // --accent color
+    pointLight.position.set(2, 4, 6);
+    pointLight.castShadow = true;
+    pointLight.shadow.mapSize.width = 1024;
+    pointLight.shadow.mapSize.height = 1024;
     scene.add(pointLight);
 
-    const pointLight2 = new THREE.PointLight(0x00ffff, 3, 100); // --primary color
-    pointLight2.position.set(-5, -5, -5);
+    const pointLight2 = new THREE.PointLight(0x00ffff, 4, 20); // --primary color
+    pointLight2.position.set(-5, -3, -4);
+    pointLight2.castShadow = false; // Only one light needs to cast shadow for performance
     scene.add(pointLight2);
 
 
@@ -97,6 +116,8 @@ export function Scene({ className, shape = 'sphere', ...props }: SceneProps) {
       }
       geometry.dispose();
       material.dispose();
+      plane.geometry.dispose();
+      (plane.material as THREE.Material).dispose();
     };
   }, [shape]);
 
