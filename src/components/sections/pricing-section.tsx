@@ -9,8 +9,14 @@ const pricingTiers = [
     name: 'Analyst',
     price: '$49',
     priceFrequency: '/month',
-    description: 'For individual traders and analysts serious about gaining an edge.',
-    features: ['Real-time Analytics Dashboard', 'On-chain Data Access (L1s)', 'Curated Social Sentiment Feeds', 'Standard Email Support'],
+    description: 'For the individual trader and analyst looking to sharpen their edge.',
+    features: [
+        'Unlimited Real-time Dashboards', 
+        'Core On-chain Data (L1s)', 
+        'Curated Social Sentiment Feeds', 
+        '24-Hour Email Support',
+        '50 AI Research Queries/Month'
+    ],
     cta: 'Start with Analyst',
     popular: false,
   },
@@ -18,8 +24,15 @@ const pricingTiers = [
     name: 'Pro',
     price: '$99',
     priceFrequency: '/month',
-    description: 'For professional traders who require institutional-grade tools and speed.',
-    features: ['All Analyst Features', 'Web & News Research Tools', 'AI-powered Narrative Reports', 'On-chain Data Access (L2s)', 'Priority Email & Chat Support'],
+    description: 'For the professional trader who needs institutional-grade tools and speed.',
+    features: [
+        'Everything in Analyst, plus:',
+        'Web & News Research Agent', 
+        'AI-Powered Narrative Reports', 
+        'Expanded On-chain Data (L2s)', 
+        'Priority Email & Chat Support',
+        '250 AI Research Queries/Month'
+    ],
     cta: 'Go Pro',
     popular: true,
   },
@@ -27,8 +40,15 @@ const pricingTiers = [
     name: 'Builder',
     price: 'Custom',
     priceFrequency: '',
-    description: 'For funds, teams, and enterprises building custom crypto solutions.',
-    features: ['All Pro Features', 'Full REST API Access', 'Dedicated Support Engineer', 'Custom Data Integrations'],
+    description: 'For funds and teams building custom solutions on top of our data.',
+    features: [
+        'Everything in Pro, plus:',
+        'Full REST API Access', 
+        'Dedicated Support Engineer', 
+        'Custom Data Integrations',
+        'On-premise Deployment Options',
+        'Unlimited AI Queries'
+    ],
     cta: 'Contact Sales',
     popular: false,
   },
@@ -38,9 +58,9 @@ export function PricingSection() {
   return (
     <Section id="pricing" className="bg-secondary">
       <div className="text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Find the Right Plan for Your Alpha</h2>
+        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Pricing That Scales With Your Ambition</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <p>Choose the plan that fits your needs. Whether you're an individual analyst, a professional trading desk, or a large enterprise, Surf Insights has a plan to help you find your edge and succeed.</p>
+          <p>Find the perfect plan to match your strategic needs. From solo analysts to large-scale enterprises, Surf Insights provides the tools you need to find your edge and execute with confidence. Start your 14-day free trial today.</p>
         </div>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3 items-stretch">

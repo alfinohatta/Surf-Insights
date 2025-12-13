@@ -35,7 +35,7 @@ export function ContactSection() {
     console.log(values);
     toast({
       title: 'Message Sent!',
-      description: "Thanks for reaching out. We'll get back to you shortly.",
+      description: "Thanks for reaching out. We'll be in touch shortly.",
     });
     form.reset();
   }
@@ -44,12 +44,10 @@ export function ContactSection() {
     <Section id="contact" className="bg-secondary">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
         <div className="flex flex-col justify-center">
-          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Let's Connect</h2>
+          <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Start the Conversation</h2>
           <div className="mt-4 text-lg text-muted-foreground space-y-4">
-            <p>Whether you have a question about our features, pricing, need a demo, or anything else, our team is ready to answer all your questions. Fill out the form, and we'll be in touch as soon as possible.</p>
-            <div className='text-base'>
-              <p>We're excited to help you navigate the crypto markets with confidence.</p>
-            </div>
+            <p>Whether you're looking for a personalized demo, have a question about our API, or want to discuss a custom enterprise solution, our team is here to help. We are passionate about helping our clients succeed and are ready to provide the answers you need.</p>
+            <p>Fill out the form, and a dedicated specialist will get back to you promptly. We're excited to learn about your goals and explore how Surf Insights can help you achieve them.</p>
           </div>
         </div>
 
@@ -98,7 +96,7 @@ export function ContactSection() {
                       <FormControl>
                         <div className="relative">
                            <MessageSquare className="absolute left-3 top-3 h-4 w-4 text-muted-foreground" />
-                          <Textarea placeholder="How can we help you succeed in the crypto markets?" {...field} rows={5} className="pl-10"/>
+                          <Textarea placeholder="Tell us about your challenges and what you hope to achieve..." {...field} rows={5} className="pl-10"/>
                         </div>
                       </FormControl>
                       <FormMessage />

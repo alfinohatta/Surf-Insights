@@ -7,25 +7,25 @@ const testimonials = [
   {
     name: 'Alex Johnson',
     title: 'Lead Trader, CryptoFun',
-    quote: 'Surf Insights has revolutionized how we approach market analysis. The speed and depth of the AI-powered reports are unmatched. We identify narratives weeks before they hit the mainstream.',
+    quote: 'Surf Insights fundamentally changed our market analysis workflow. The AI-powered reports are not just fast, they\'re insightful. We consistently identify and position for new narratives weeks before they hit the mainstream crypto chatter. It\'s our single biggest source of alpha.',
     avatar: 'AJ',
   },
   {
     name: 'Samantha Lee',
-    title: 'DeFi Protocol Founder',
-    quote: 'The natural language queries save my research team hundreds of hours every month. It’s like having a crypto-native data scientist on staff, 24/7. An absolute game-changer for product strategy.',
+    title: 'Founder, Nova Protocol',
+    quote: 'The natural language query feature saves our research team hundreds of hours each month. Instead of manual data pulls, we can just ask complex questions and get structured answers instantly. It’s like having a crypto-native data scientist on staff 24/7. An absolute game-changer.',
     avatar: 'SL',
   },
   {
     name: 'Mike Chen',
-    title: 'Independent Crypto Analyst',
-    quote: 'From sentiment analysis to deep on-chain trends, Surf gives me the confidence to make informed decisions quickly. It’s the highest ROI tool in my entire analytics stack. A must-have.',
+    title: 'Independent Analyst & Publisher',
+    quote: 'As a solo analyst, my time is my most valuable asset. Surf gives me the leverage of a full research team, allowing me to dig into sentiment, on-chain trends, and exchange flows with confidence. It’s the highest ROI tool in my entire analytics stack. A must-have for anyone serious about this space.',
     avatar: 'MC',
   },
   {
     name: 'Emily Rose',
     title: 'Partner, Web3 Ventures',
-    quote: 'We use Surf for due diligence on every new project we evaluate. The ability to pull structured, unbiased reports from fragmented sources is invaluable and has saved us from several bad investments.',
+    quote: 'We use Surf Insights for deep due diligence on every potential investment. The platform\'s ability to pull structured, unbiased reports from fragmented sources is invaluable. It has not only highlighted strong opportunities but has also saved us from several potentially poor investment decisions.',
     avatar: 'ER',
   },
 ];
@@ -34,9 +34,9 @@ export function TestimonialsSection() {
   return (
     <Section id="testimonials">
       <div className="text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Loved by the Best in Crypto</h2>
+        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Trusted by the Sharpest Minds in Crypto</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <p>Hear from our users—from solo analysts to top trading firms—about how Surf Insights has transformed their crypto analysis and trading workflows. Their success is our success.</p>
+          <p>Hear directly from our users—from solo analysts to top-tier trading firms—about how Surf Insights has elevated their crypto analysis and decision-making workflows. Their success is our driving force.</p>
         </div>
       </div>
       <Carousel

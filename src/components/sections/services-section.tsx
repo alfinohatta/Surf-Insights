@@ -5,23 +5,23 @@ import { Section } from './section';
 const services = [
   {
     icon: <BarChart className="h-8 w-8 text-primary" />,
-    title: 'Real-Time Analytics',
-    description: 'Process and visualize terabytes of blockchain data from multiple sources in real-time. Never miss a market-moving event.',
+    title: 'Real-Time Analytics Engine',
+    description: 'Instantly process and visualize terabytes of blockchain data from multiple L1s and L2s. Never miss a market-moving event with block-by-block data ingestion.',
   },
   {
     icon: <Search className="h-8 w-8 text-primary" />,
-    title: 'In-Depth Research',
-    description: 'Leverage our AI to conduct deep research across on-chain data, social feeds, and millions of web sources to uncover emerging narratives.',
+    title: 'Cross-Domain Research',
+    description: 'Our AI agent conducts deep research across on-chain data, social feeds, and millions of web sources to uncover emerging narratives and thematic trends.',
   },
   {
     icon: <Bot className="h-8 w-8 text-primary" />,
-    title: 'AI-Powered Insights',
-    description: 'Go beyond raw data. Our platform provides automated reports, anomaly detection, and predictive analytics to give you a clear edge.',
+    title: 'AI-Synthesized Insights',
+    description: 'Move beyond raw data. Receive automated reports, anomaly alerts, and predictive analytics that highlight critical signals and cut through the market noise.',
   },
   {
     icon: <Feather className="h-8 w-8 text-primary" />,
-    title: 'Natural Language Queries',
-    description: 'Interact with complex crypto data using simple, conversational language. Ask questions, get answers, and iterate your analysis instantly.',
+    title: 'Natural Language Interface',
+    description: 'Interact with complex crypto data using simple, conversational language. Ask questions like "Show me whale wallets buying new AI tokens" and get instant answers.',
   },
 ];
 
@@ -29,9 +29,9 @@ export function ServicesSection() {
   return (
     <Section id="services" className="bg-secondary">
       <div className="text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">An Unfair Advantage</h2>
+        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Intelligence, Not Just Information</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <p>Our platform offers a suite of services designed to provide you with a competitive edge. From real-time analytics to automated AI reports, we provide the tools you need to master the crypto markets.</p>
+          <p>Our platform is an integrated suite of services engineered to provide a decisive analytical advantage. We equip you with the tools to master the complexities of the crypto markets, from real-time monitoring to automated AI discovery.</p>
         </div>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">

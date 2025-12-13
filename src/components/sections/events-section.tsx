@@ -6,19 +6,19 @@ const events = [
   {
     date: 'OCT 22',
     title: 'Web3 Builders Summit',
-    description: 'Join us for a deep dive into the future of decentralized applications, featuring talks from industry leaders on scalability, security, and user experience.',
+    description: 'A two-day virtual summit focused on the future of dApps. Join talks from industry leaders on modular architecture, zero-knowledge proofs, and creating delightful user experiences in a decentralized world.',
     location: 'Online',
   },
   {
     date: 'NOV 05',
     title: 'DeFi Alpha: A Data Masterclass',
-    description: 'A live, hands-on webinar demonstrating how to leverage Surf Insights to identify alpha in DeFi. Learn advanced on-chain analysis techniques.',
+    description: 'This live, hands-on webinar will guide you through using Surf Insights to find verifiable alpha in DeFi. Learn advanced on-chain forensics and narrative-spotting techniques directly from our research team.',
     location: 'Webinar',
   },
   {
     date: 'DEC 01',
     title: 'Crypto Traders London Meetup',
-    description: 'An informal meetup for professional traders to discuss strategies, market trends, and network with peers over drinks. Sponsored by Surf Insights.',
+    description: 'An exclusive, informal meetup for professional traders and quants. Discuss strategies, market structure, and network with your peers over drinks. Sponsored and hosted by Surf Insights.',
     location: 'London, UK',
   },
 ];
@@ -27,9 +27,9 @@ export function EventsSection() {
   return (
     <Section id="events">
       <div className="text-center">
-        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Community & Events</h2>
+        <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Connect with the Community</h2>
         <div className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          <p>Join our growing community at upcoming digital and physical events. Connect with fellow crypto enthusiasts, learn from experts, and get a firsthand look at the latest features from the Surf Insights platform.</p>
+          <p>We believe learning and growth happen best in community. Join us at our upcoming digital and in-person events to connect with fellow crypto professionals, learn from experts, and get a sneak peek at the future of the Surf Insights platform.</p>
         </div>
       </div>
       <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
@@ -44,7 +44,7 @@ export function EventsSection() {
               <CardDescription className="mt-2 text-base">{event.description}</CardDescription>
             </CardHeader>
             <CardFooter>
-              <Button variant="outline" className='w-full'>Register Now</Button>
+              <Button variant="outline" className='w-full'>RSVP and Details</Button>
             </CardFooter>
           </Card>
         ))}
