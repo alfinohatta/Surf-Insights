@@ -49,12 +49,12 @@ export function Scene({ className, shape = 'sphere', ...props }: SceneProps) {
         break;
     }
 
-    // Material
+    // Material - Enhanced for more realism
     const material = new THREE.MeshStandardMaterial({
       color: 0x00ffff, // --primary color
-      metalness: 0.9,
-      roughness: 0.1,
-      wireframe: false, // Changed for solid, realistic look
+      metalness: 1.0, // More metallic
+      roughness: 0.2, // A bit less rough for sharper reflections
+      wireframe: false,
     });
     const mesh = new THREE.Mesh(geometry, material);
     mesh.castShadow = true;
@@ -63,30 +63,36 @@ export function Scene({ className, shape = 'sphere', ...props }: SceneProps) {
     // A plane to receive shadows, but it's invisible
     const plane = new THREE.Mesh(
         new THREE.PlaneGeometry(100, 100),
-        new THREE.ShadowMaterial({ opacity: 0.2 })
+        new THREE.ShadowMaterial({ opacity: 0.3 }) // Increased shadow opacity
     );
     plane.receiveShadow = true;
-    plane.position.z = -2;
+    plane.position.z = -5; // Moved back to catch shadows better
+    plane.rotation.x = -Math.PI / 8; // Tilted slightly
     scene.add(plane);
 
-    // Lights
-    const hemisphereLight = new THREE.HemisphereLight(0xffffff, 0x000000, 0.2);
+    // Lights - Adjusted for more dramatic effect
+    const hemisphereLight = new THREE.HemisphereLight(0xffffff, 0x000000, 0.1);
     scene.add(hemisphereLight);
 
-    const ambientLight = new THREE.AmbientLight(0xffffff, 0.1);
+    const ambientLight = new THREE.AmbientLight(0xffffff, 0.2); // Slightly brighter ambient
     scene.add(ambientLight);
 
-    const pointLight = new THREE.PointLight(0xccff00, 5, 20); // --accent color
-    pointLight.position.set(2, 4, 6);
+    const pointLight = new THREE.PointLight(0xccff00, 10, 30); // --accent color, more intense
+    pointLight.position.set(5, 5, 5);
     pointLight.castShadow = true;
-    pointLight.shadow.mapSize.width = 1024;
-    pointLight.shadow.mapSize.height = 1024;
+    pointLight.shadow.mapSize.width = 2048; // Higher resolution shadow map
+    pointLight.shadow.mapSize.height = 2048;
+    pointLight.shadow.bias = -0.0001; // Mitigate shadow artifacts
     scene.add(pointLight);
 
-    const pointLight2 = new THREE.PointLight(0x00ffff, 4, 20); // --primary color
-    pointLight2.position.set(-5, -3, -4);
-    pointLight2.castShadow = false; // Only one light needs to cast shadow for performance
+    const pointLight2 = new THREE.PointLight(0x00ffff, 8, 30); // --primary color
+    pointLight2.position.set(-5, -5, -5);
+    pointLight2.castShadow = false;
     scene.add(pointLight2);
+    
+    const directionalLight = new THREE.DirectionalLight(0xffffff, 0.5);
+    directionalLight.position.set(0, 0, 10);
+    scene.add(directionalLight);
 
 
     // Animation
